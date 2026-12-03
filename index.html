@@ -18,7 +18,7 @@ a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:po
 *{-webkit-tap-highlight-color:transparent}
 a,button{outline:none;-webkit-user-select:none;user-select:none}
 a:focus,button:focus,a:focus-visible,button:focus-visible{outline:none}
-.wrap{max-width:1080px;margin:0 auto;padding:0 clamp(16px,4vw,28px)}
+.wrap{max-width:960px;margin:0 auto;padding:0 clamp(20px,5vw,40px);width:100%}
 #glow{position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(420px circle at var(--x,50%) var(--y,20%),rgba(167,139,250,.13),transparent 70%)}
 main,nav,footer{position:relative;z-index:1}
 #prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--pink),var(--violet));z-index:50}
@@ -85,61 +85,42 @@ h1{font-size:clamp(48px,14vw,120px);line-height:.95;margin:24px 0 10px;font-weig
 @keyframes bl{50%{opacity:0}}
 .sub{max-width:600px;margin:10px auto 26px;color:var(--mute);font-size:clamp(15px,2.4vw,17px)}
 .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-block;padding:12px 24px;border-radius:99px;font-weight:600;font-size:14px;border:1px solid var(--line);background:transparent;transition:.25s}
+.btn{display:inline-block;padding:14px 32px;border-radius:99px;font-weight:600;font-size:15px;border:1px solid var(--line);background:transparent;transition:.25s;text-align:center}
 .btn.p{background:linear-gradient(90deg,var(--pink),#c084fc);color:#12060a;border:0;box-shadow:0 0 30px rgba(242,112,127,.3)}
 .btn:hover{transform:translateY(-2px);border-color:var(--violet)}
 .btn:disabled{opacity:.6;cursor:not-allowed;transform:none}
-.pill{border:1px solid var(--line);background:var(--surface);border-radius:99px;padding:5px 13px;font-size:12.5px;color:var(--mute);transition:.2s}
-.pill:hover{color:var(--text)}.pill.on{background:linear-gradient(90deg,var(--pink),#c084fc);color:#12060a;border-color:transparent;font-weight:600}
-section{padding:clamp(56px,10vw,88px) 0}
+section{padding:clamp(60px,10vw,100px) 0}
 .eyebrow{color:var(--pink);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
 h2{font-size:clamp(30px,7vw,52px);margin:8px 0 30px;text-transform:uppercase;line-height:1.05}
-.about{display:grid;grid-template-columns:1.3fr 1fr;gap:34px}
-.about p{color:var(--mute);margin:0 0 16px}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:48px}
+.about p{color:var(--mute);margin:0 0 16px;font-size:17px}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
-.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
-.sk{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:0 14px 34px rgba(0,0,0,.4),0 0 24px rgba(167,139,250,.06);animation:flt 4s ease-in-out infinite}
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.sk{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 20px;box-shadow:0 14px 34px rgba(0,0,0,.4),0 0 24px rgba(167,139,250,.06);animation:flt 4s ease-in-out infinite}
 .sk:nth-child(2n){animation-delay:-1.3s;animation-duration:4.7s}.sk:nth-child(3n){animation-delay:-2.5s;animation-duration:5.3s}
 @keyframes flt{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
 .sk.hide{display:none}
 .sk div{display:flex;justify-content:space-between;font-size:14px}.sk span:last-child{color:var(--violet);font-weight:600}
 .track{height:6px;background:#1b1b25;border-radius:9px;margin-top:9px;overflow:hidden}
 .fill{height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--violet));border-radius:9px;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
-.sk small{display:block;color:var(--mute);margin-top:6px;font-size:12px}
-.projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.3s;cursor:pointer;text-align:left;padding:0;display:block;width:100%}
-.card.hide{display:none}
-.card:hover{transform:translateY(-6px);border-color:#a78bfa88;box-shadow:0 20px 50px rgba(167,139,250,.15)}
-.thumb{height:130px;display:flex;align-items:flex-end;gap:6px;padding:16px;background:radial-gradient(circle at 70% 20%,rgba(167,139,250,.3),transparent 60%),#0a0a10}
-.thumb i{flex:1;border-radius:4px 4px 0 0;background:linear-gradient(var(--pink),var(--violet));opacity:.85}
-.cb{padding:18px 20px 20px}.cb h3{font-size:19px;margin-bottom:6px}
-.cb p{color:var(--mute);font-size:14px;margin:0 0 12px}
-.chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{font-size:12px;padding:4px 10px;border-radius:99px;border:1px solid var(--line);color:var(--mute)}
-.more{margin-top:12px;font-size:13px;font-weight:600;color:var(--pink)}
-.two{display:grid;grid-template-columns:1.4fr 1fr;gap:36px}
+.sk small{display:block;color:var(--mute);margin-top:8px;font-size:13px}
+.two{display:grid;grid-template-columns:1.2fr 1fr;gap:48px}
 .tl{border-left:1px solid var(--line);margin-left:6px}
-.ti{position:relative;padding:0 0 26px 24px}
+.ti{position:relative;padding:0 0 32px 28px}
 .ti::before{content:"";position:absolute;left:-6px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--pink);box-shadow:0 0 14px var(--pink)}
 .ti small{color:var(--violet);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
-.ti h3{font-size:19px;margin:2px 0}.ti p{margin:0;color:var(--mute);font-size:14px}
-.job{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:10px;max-width:520px}
-.job .sum{margin:0 0 10px;font-size:14px;color:var(--mute)}
-.job .more-btn{background:none;border:0;padding:0;margin-top:12px;color:var(--pink);font-size:13px;font-weight:600}
-.job ul{margin:12px 0 0;padding-left:18px;color:var(--mute);font-size:14px;display:none}.job.open ul{display:block}
-.job li{margin-bottom:6px}
-.contact{text-align:center}
-.contact h2{font-size:clamp(32px,8vw,72px)}
-.form{position:relative;max-width:560px;margin:0 auto 24px;display:grid;gap:12px;text-align:left}
-.form input,.form textarea{width:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:13px 14px;color:var(--text);font:inherit;font-size:16px;outline:0}
-.form input:focus,.form textarea:focus{border-color:var(--violet);box-shadow:0 0 0 3px rgba(167,139,250,.18)}
-.soc{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px}
-footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;color:var(--mute);font-size:13px}
-#modal{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.75);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:16px}
-#modal.show{display:flex}
-.mbox{background:var(--surface);border:1px solid var(--line);border-radius:18px;max-width:560px;width:100%;max-height:88vh;overflow:auto;padding:24px;position:relative}
-.mbox h3{font-size:24px;margin-bottom:10px}.mbox p{color:var(--mute);margin:0 0 12px}
-.mbox ul{color:var(--mute);padding-left:18px}.x{position:absolute;top:12px;right:14px;background:none;border:1px solid var(--line);border-radius:50%;width:34px;height:34px}
-#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);background:var(--text);color:#111;padding:10px 18px;border-radius:99px;font-size:14px;font-weight:600;opacity:0;transition:.3s;z-index:70;pointer-events:none}
+.ti h3{font-size:22px;margin:4px 0}.ti p{margin:0;color:var(--mute);font-size:15px}
+.job{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;margin-top:16px}
+.job .sum{margin:0 0 12px;font-size:15px;color:var(--mute)}
+.job .more-btn{background:none;border:0;padding:0;margin-top:16px;color:var(--pink);font-size:14px;font-weight:600;cursor:pointer}
+.job ul{margin:16px 0 0;padding-left:20px;color:var(--mute);font-size:15px;display:none;line-height:1.7}.job.open ul{display:block}
+.job li{margin-bottom:8px}
+.contact{text-align:center;min-height:50vh;display:flex;flex-direction:column;justify-content:center}
+.contact h2{font-size:clamp(40px,9vw,80px);margin-bottom:40px}
+.soc{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;max-width:700px;margin:0 auto}
+.soc .btn{flex:1;min-width:180px;font-size:16px;padding:18px 32px;box-shadow:0 10px 25px rgba(0,0,0,0.3)}
+footer{border-top:1px solid var(--line);padding:32px 0;text-align:center;color:var(--mute);font-size:14px}
+#toast{position:fixed;left:50%;bottom:calc(32px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);background:var(--text);color:#111;padding:12px 24px;border-radius:99px;font-size:15px;font-weight:600;opacity:0;transition:.3s;z-index:70;pointer-events:none}
 #toast.show{opacity:1;transform:translate(-50%,0)}
 .rv{opacity:0;transform:translateY(24px);transition:.8s}.rv.in{opacity:1;transform:none}
 @media(max-width:760px){
@@ -147,7 +128,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;color:v
 nav ul{position:absolute;top:60px;left:0;right:0;flex-direction:column;gap:0;background:#08080b;border-bottom:1px solid var(--line);display:none;padding:8px 20px}
 nav ul.open{display:flex}nav ul a{display:block;padding:14px 0;border:0}
 .about,.two{grid-template-columns:1fr}.hero{padding-top:44px}
-.btn{padding:12px 20px}}
+.soc .btn{flex:1 1 100%}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.ldl span{opacity:1;transform:none}.lit .beam{opacity:1}}
 </style>
 </head>
@@ -156,7 +137,7 @@ nav ul.open{display:flex}nav ul a{display:block;padding:14px 0;border:0}
 <div id="prog"></div><div id="glow"></div>
 <nav><div class="wrap"><a class="logo" href="#top">VANSH<b>.</b>DATA</a>
 <button type="button" id="burger" aria-label="Menu">☰</button>
-<ul id="menu"><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#work">Work</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+<ul id="menu"><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
 <main>
 <header class="hero" id="top"><div class="beam"></div><div class="halo"></div><div class="wrap">
 <h1 id="name" role="button" tabindex="0" aria-label="Toggle the lights"><span class="nt">Vansh</span><i class="led"></i></h1>
@@ -164,7 +145,7 @@ nav ul.open{display:flex}nav ul a{display:block;padding:14px 0;border:0}
 <div class="det"><div><span class="tag"><span class="dot"></span> Open to Data Analyst roles</span>
 <div class="role" id="role"></div>
 <p class="sub">Fresher data analyst with hands-on Python experience from my internship at BizzAppDev Systems Pvt. Ltd. I turn raw data into clear insights and dashboards.</p>
-<div class="btns"><a class="btn p" href="#work">View my work</a><a class="btn" href="#contact">Hire me</a></div>
+<div class="btns"><a class="btn p" href="#experience">Experience</a><a class="btn" href="#contact">Get in touch</a></div>
 </div></div></div></header>
 <div class="rest"><div>
 
@@ -183,43 +164,30 @@ nav ul.open{display:flex}nav ul a{display:block;padding:14px 0;border:0}
 <div class="skills" id="skl"></div>
 </div></section>
 
-<section id="work"><div class="wrap">
-<div class="eyebrow">03 · Work</div><h2>Selected projects</h2>
-<div class="tabs" id="ptabs"></div>
-<div class="projects" id="prj"></div>
-</div></section>
-
 <section id="experience"><div class="wrap two rv">
-<div><div class="eyebrow">04 · Experience</div><h2 style="font-size:clamp(28px,5vw,36px)">Internship</h2>
+<div><div class="eyebrow">03 · Experience</div><h2 style="font-size:clamp(28px,5vw,36px)">Internship</h2>
 <div class="tl"><div class="ti"><small>20 Nov – 20 Dec 2025 · Ahmedabad</small><h3>Python Developer Intern · BizzAppDev</h3><p>BizzAppDev Systems Pvt. Ltd. · experience letter received.</p>
 <div class="job" id="job"><p class="sum">Python scripting, data processing and automated reports with Pandas, in a real development team.</p>
-<div class="chips"><span>Python</span><span>Pandas</span><span>NumPy</span><span>MySQL</span><span>SQLite</span><span>Git / GitHub</span><span>PyTest</span></div>
+<div class="chips" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px"><span style="font-size:13px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);color:var(--mute)">Python</span><span style="font-size:13px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);color:var(--mute)">Pandas</span><span style="font-size:13px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);color:var(--mute)">NumPy</span><span style="font-size:13px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);color:var(--mute)">MySQL</span><span style="font-size:13px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);color:var(--mute)">SQLite</span><span style="font-size:13px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);color:var(--mute)">Git / GitHub</span><span style="font-size:13px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);color:var(--mute)">PyTest</span></div>
 <ul id="jobul"><li>Set up a Python development environment and learned the company’s workflow and coding standards.</li><li>Wrote and debugged Python scripts for data processing, and completed a data processing module.</li><li>Automated report generation using Python libraries such as Pandas and NumPy.</li><li>Handled large datasets in smaller chunks to avoid memory errors, and fixed data format and type mismatches.</li><li>Worked with APIs and databases (MySQL, SQLite).</li><li>Used Git and GitHub for version control and wrote unit tests with PyTest.</li><li>Took part in team discussions and code reviews, and improved code readability and documentation.</li><li>Mentor feedback: moved from academic concepts to professional development practices, with a solid understanding of the software development life cycle.</li></ul>
 <button class="more-btn" id="jobbtn" type="button" aria-expanded="false" aria-controls="jobul">More details ▾</button></div></div></div></div>
-<div><div class="eyebrow">05 · Education</div><h2 style="font-size:clamp(28px,5vw,36px)">Background</h2>
-<div class="tl"><div class="ti"><small>Graduated May 2026</small><h3>B.Sc. Computer Science &amp; IT</h3><p>Silver Oak University</p><p style="margin-top:6px"><b style="color:var(--text)">CGPA: 7.22</b></p></div></div></div>
+<div><div class="eyebrow">04 · Education</div><h2 style="font-size:clamp(28px,5vw,36px)">Background</h2>
+<div class="tl"><div class="ti"><small>Graduated May 2026</small><h3>B.Sc. Computer Science &amp; IT</h3><p>Silver Oak University</p><p style="margin-top:8px"><b style="color:var(--text);font-size:17px">CGPA: 7.22</b></p></div></div></div>
 </div></section>
 
 <section id="contact" class="contact"><div class="wrap rv">
-<div class="eyebrow">06 · Contact</div><h2>Let’s work together</h2>
-<form class="form" id="form" autocomplete="on"><input id="fn" name="name" placeholder="Your name" maxlength="80" required><input id="fe" name="email" type="email" placeholder="Your email" maxlength="120" required><textarea id="fm" name="message" rows="4" placeholder="Tell me about the role or project" minlength="5" maxlength="1500" required></textarea><input id="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0"><button class="btn p" id="send" type="submit">Send message</button></form>
-<div class="soc"><button type="button" class="btn p" id="mailbtn">Email me</button><a class="btn" href="https://www.linkedin.com/in/rajputvansh/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="btn" href="https://github.com/rajputvansh-tech" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+<div class="eyebrow">05 · Contact</div><h2>Let’s work together</h2>
+<p class="sub" style="margin-bottom:48px;font-size:18px">Feel free to reach out via email or connect with me on professional platforms.</p>
+<div class="soc"><button type="button" class="btn p" id="mailbtn">Email me</button><a class="btn p" href="https://www.linkedin.com/in/rajputvansh/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="btn p" href="https://github.com/rajputvansh-tech" target="_blank" rel="noopener noreferrer">GitHub</a></div>
 </div></section>
 </div></div>
 </main>
 <footer>© 2026 Vansh Rajput · Data Analyst Portfolio</footer>
-<div id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="mbox"><button type="button" class="x" id="mx" aria-label="Close">✕</button><div id="mc"></div></div></div>
 <div id="toast" role="status" aria-live="polite"></div>
 
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const SK=[["Python (Pandas, NumPy)",88,"code","Core language, used at BizzAppDev"],["SQL",85,"code","Joins, CTEs, MySQL and SQLite"],["Git & GitHub",80,"code","Version control, used during internship"],["Matplotlib / Seaborn",80,"code","Charts for EDA and reports"],["Excel",90,"bi","Pivot tables, Power Query"],["Power BI",78,"bi","Dashboards and DAX basics"],["Statistics",80,"stat","Distributions, hypothesis tests"],["Data cleaning & EDA",90,"stat","Missing data, outliers, features"]];
-const PR=[
-{t:"Indian Startup Funding EDA",d:"Exploratory data analysis in Python on Indian startup funding data, looking at funding trends across years, sectors and cities.",k:["Python"],b:[35,50,45,70,85,60],u:"https://github.com/rajputvansh-tech/indian-startup-funding-eda",l:["Cleaned and prepared the funding dataset.","Explored trends by year, sector and location.","Visualised the findings with charts.","Documented the analysis in a notebook."]},
-{t:"Hospital ER Dashboard",d:"An Excel dashboard that turns emergency room data into clear, easy-to-read charts and key numbers.",k:["Excel"],b:[55,40,70,60,85,50],u:"https://github.com/rajputvansh-tech/hospital-er-dashboard-excel",l:["Cleaned and structured the raw ER data.","Built pivot tables for the key metrics.","Designed charts and an easy-to-read dashboard.","Added filters so users can explore the data."]},
-{t:"Zomato Restaurant Analysis",d:"A Power BI dashboard analysing Zomato restaurant data such as ratings, cuisines, costs and locations.",k:["Power BI"],b:[60,80,45,90,55,70],u:"https://github.com/rajputvansh-tech/zomato-restaurant-analysis",l:["Prepared and modelled the restaurant data.","Created measures and visuals in Power BI.","Compared ratings, cuisines and locations.","Built an interactive dashboard with filters."]},
-{t:"Olist E-commerce SQL Analysis",d:"SQL analysis of the Olist e-commerce dataset, covering orders, customers, products and sales.",k:["SQL"],b:[40,65,55,80,95,75],u:"https://github.com/rajputvansh-tech/olist-ecommerce-sql-analysis",l:["Wrote SQL queries using joins and aggregations.","Analysed orders, revenue and delivery data.","Looked at customer and product patterns.","Documented the queries and the results."]}];
-function safeHttpsUrl(raw){try{const u=new URL(raw);return u.protocol==="https:"?u.href:"#"}catch(_){return "#"}}
 function el(tag,attrs={},kids=[]){const n=document.createElement(tag);for(const[k,v]of Object.entries(attrs)){if(k==="text")n.textContent=String(v);else if(k==="class")n.className=String(v);else n.setAttribute(k,String(v))}for(const c of kids)if(c)n.appendChild(c);return n}
 /* role typing */
 const roles=["Data Analyst","Python Developer","SQL Storyteller","Dashboard Builder"];let ri=0,ci=0,del=false;
@@ -227,34 +195,13 @@ const roles=["Data Analyst","Python Developer","SQL Storyteller","Dashboard Buil
 /* skills */
 SK.forEach(([name,pct,cat,desc])=>{const w=Math.max(0,Math.min(100,Number(pct)||0));$("#skl").appendChild(el("div",{class:"sk","data-c":cat,"data-k":name},[el("div",{},[el("span",{text:name}),el("span",{text:w+"%"})]),el("div",{class:"track"},[el("div",{class:"fill","data-w":w})]),el("small",{text:desc})]))});
 $("#tabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;$$("#tabs .pill").forEach(p=>p.classList.toggle("on",p===b));$$(".sk").forEach(s=>{s.classList.toggle("hide",b.dataset.t!=="all"&&s.dataset.c!==b.dataset.t);s.querySelector(".fill").style.width=s.querySelector(".fill").dataset.w+"%"})};
-/* projects */
-const tags=["All",...new Set(PR.flatMap(p=>p.k))];
-tags.forEach((t,i)=>$("#ptabs").appendChild(el("button",{class:"pill"+(i?"":" on"),type:"button","data-t":t,text:t})));
-PR.forEach((p,i)=>{$("#prj").appendChild(el("button",{class:"card",type:"button","data-i":i,"data-k":p.k.join(",")},[el("div",{class:"thumb"},p.b.map(v=>el("i",{style:"height:"+Math.max(5,Math.min(100,Number(v)||0))+"%"}))),el("div",{class:"cb"},[el("h3",{text:p.t}),el("p",{text:p.d}),el("div",{class:"chips"},p.k.map(k=>el("span",{text:k}))),el("div",{class:"more",text:"View details →"})])]))});
-function filt(t){$$("#ptabs .pill").forEach(p=>p.classList.toggle("on",p.dataset.t===t));$$(".card").forEach(c=>c.classList.toggle("hide",t!=="All"&&!c.dataset.k.split(",").includes(t)))}
-$("#ptabs").onclick=e=>{const b=e.target.closest("button");if(b)filt(b.dataset.t)};
-$("#prj").onclick=e=>{const c=e.target.closest(".card");if(!c)return;const p=PR[Number(c.dataset.i)];if(!p)return;const mc=$("#mc");mc.replaceChildren();mc.append(el("h3",{id:"mt",text:p.t}),el("p",{text:p.d}),el("ul",{},p.l.map(x=>el("li",{text:x}))),el("div",{class:"chips"},p.k.map(k=>el("span",{text:k}))),el("div",{class:"soc",style:"justify-content:flex-start"},[el("a",{class:"btn p",href:safeHttpsUrl(p.u),target:"_blank",rel:"noopener noreferrer",text:"View on GitHub"})]));$("#modal").classList.add("show")};
 /* job */
 $("#jobbtn").onclick=()=>{const o=$("#job").classList.toggle("open");$("#jobbtn").textContent=o?"Less details ▴":"More details ▾";$("#jobbtn").setAttribute("aria-expanded",String(o))};
-const close=()=>$("#modal").classList.remove("show");$("#mx").onclick=close;$("#modal").onclick=e=>{if(e.target.id==="modal")close()};addEventListener("keydown",e=>e.key==="Escape"&&close());
 /* contact */
 function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),2200)}
 const MAIL=["rajputvanshajay","gmail.com"].join("@");
 $("#mailbtn").onclick=()=>{const mob=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent),sub=encodeURIComponent("Hello Vansh");if(mob){location.href="mailto:"+MAIL+"?subject="+sub;return}const w=window.open("https://mail.google.com/mail/?view=cm&fs=1&to="+encodeURIComponent(MAIL)+"&su="+sub,"_blank","noopener");if(!w)location.href="mailto:"+MAIL+"?subject="+sub};
-/* Messages go to your inbox through FormSubmit (free). After you activate it once, replace MAIL in the next line with the private code they email you. */
-const FORM_URL="https://formsubmit.co/ajax/"+MAIL;
-const T0=Date.now(),emailRe=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/,clean=s=>s.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g,"").trim();let lastSend=0,ctrl=null;
-$("#form").onsubmit=async e=>{e.preventDefault();if($("#hp").value)return;
-if(Date.now()-T0<4000){toast("Please wait a moment and try again");return}
-if(Date.now()-lastSend<30000){toast("Please wait before sending another message");return}
-const btn=$("#send"),name=clean($("#fn").value),email=clean($("#fe").value),msg=clean($("#fm").value);
-if(!name||!emailRe.test(email)||msg.length<5){toast("Please enter a valid name, email and message");return}
-if((msg.match(/https?:\/\//gi)||[]).length>2){toast("Please remove extra links from your message");return}
-btn.disabled=true;btn.textContent="Sending…";ctrl=new AbortController();const timer=setTimeout(()=>ctrl.abort(),12000);
-try{const r=await fetch(FORM_URL,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({name:name,email:email,message:msg,_subject:"Portfolio message from "+name,_replyto:email,_template:"table",_captcha:"false"}),signal:ctrl.signal,credentials:"omit"});
-clearTimeout(timer);if(!r.ok)throw 0;lastSend=Date.now();e.target.reset();btn.textContent="Sent ✓";toast("Message sent. Thank you!");setTimeout(()=>{btn.disabled=false;btn.textContent="Send message"},30000)}
-catch(_){clearTimeout(timer);toast("Could not send. Please try again later.");btn.disabled=false;btn.textContent="Send message"}};
-addEventListener("pagehide",()=>{if(ctrl)ctrl.abort();$("#form").reset()});
+addEventListener("pagehide",()=>{});
 /* nav + scroll */
 $("#burger").onclick=()=>$("#menu").classList.toggle("open");$$("#menu a").forEach(a=>a.onclick=()=>$("#menu").classList.remove("open"));
 addEventListener("scroll",()=>{const h=document.documentElement;$("#prog").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"},{passive:true});
