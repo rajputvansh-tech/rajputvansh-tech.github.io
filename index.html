@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://formsubmit.co; form-action 'none'; base-uri 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Vansh Rajput · Data Analyst Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050507;--surface:#0e0e14;--line:#23232e;--text:#ededf2;--mute:#9a9aae;--pink:#f2707f;--violet:#a78bfa;--ok:#4ade80;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.disp{font-family:"Chakra Petch",Impact,sans-serif;letter-spacing:.02em;margin:0}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}
+*{-webkit-tap-highlight-color:transparent}
+a,button{outline:none;-webkit-user-select:none;user-select:none}
+a:focus,button:focus,a:focus-visible,button:focus-visible{outline:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 clamp(16px,4vw,28px)}
+#glow{position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(420px circle at var(--x,50%) var(--y,20%),rgba(167,139,250,.13),transparent 70%)}
+main,nav,footer{position:relative;z-index:1}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--pink),var(--violet));z-index:50}
+nav{position:sticky;top:0;z-index:30;background:rgba(5,5,7,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.logo{font:700 16px "Chakra Petch",sans-serif;letter-spacing:.08em}.logo b{color:var(--pink)}
+nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+nav ul a{padding:6px 0;border-bottom:2px solid transparent}nav ul a:hover,nav ul a.on{color:var(--text);border-color:var(--pink)}
+#burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:38px;font-size:18px}
+.hero{position:relative;text-align:center;padding:64px 0 80px;overflow:hidden}
+.beam{position:absolute;top:0;left:0;right:0;margin:0 auto;width:min(640px,100%);height:660px;transform-origin:50% 0;pointer-events:none;opacity:0;transition:opacity 1s;animation:sway 7s ease-in-out infinite alternate}
+.beam::before{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(255,255,255,.36),rgba(255,255,255,.09) 55%,transparent);clip-path:polygon(47% 0,53% 0,100% 100%,0 100%);filter:blur(1.5px)}
+.beam::after{content:"";position:absolute;left:50%;top:-4px;width:46px;height:14px;margin-left:-23px;border-radius:0 0 24px 24px;background:#dcdce8;box-shadow:0 0 30px 10px rgba(255,255,255,.5)}
+@keyframes sway{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}
+@keyframes fl{0%{opacity:0}10%{opacity:1}18%{opacity:.15}30%{opacity:1}38%{opacity:.35}52%{opacity:1}}
+.lit .beam{opacity:1;animation:sway 7s ease-in-out infinite alternate,fl 1.1s 1}
+.halo{position:absolute;left:50%;top:20px;width:min(720px,120%);height:400px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(242,112,127,.28),rgba(167,139,250,.14) 55%,transparent);opacity:0;transition:opacity 1.2s;pointer-events:none;filter:blur(10px)}
+.lit .halo{opacity:1;animation:hp 4s ease-in-out infinite alternate}
+@keyframes hp{from{transform:translateX(-50%) scale(.92)}to{transform:translateX(-50%) scale(1.08)}}
+.hero .wrap{position:relative}
+.hero{transition:padding .9s}
+body:not(.lit) .hero{padding-top:16vh;padding-bottom:16vh}
+#name{display:inline-block;position:relative;padding:.1em .34em .14em;border-radius:.26em;cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;background:linear-gradient(180deg,#262632,#0d0d12);-webkit-background-clip:border-box;background-clip:border-box;color:inherit;border:1px solid #3c3c4b;box-shadow:0 .07em 0 #000,0 .13em .25em #000c,inset 0 .02em 0 #ffffff26,inset 0 -.05em .1em #000;transition:transform .35s cubic-bezier(.3,1.6,.5,1),box-shadow .6s,border-color .6s;animation:edge 1.8s ease-in-out infinite alternate}
+@keyframes edge{from{border-color:#3c3c4b}to{border-color:#a78bfa;box-shadow:0 .07em 0 #000,0 .13em .25em #000c,inset 0 .02em 0 #ffffff26,inset 0 -.05em .1em #000,0 0 36px 4px rgba(167,139,250,.4)}}
+#name:active{transform:translateY(.04em)}
+.lit #name{animation:none;transform:translateY(.05em);border-color:#a78bfa99;box-shadow:0 .02em 0 #000,inset 0 .08em .2em #000,0 0 70px rgba(167,139,250,.35),0 0 120px rgba(242,112,127,.2)}
+.nt{display:block;background:linear-gradient(180deg,#8d8d9c,#3a3a47);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 .02em 0 rgba(255,255,255,.18))}
+.lit .nt{background:linear-gradient(180deg,#fff,var(--pink) 62%,var(--violet));-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 0 .18em rgba(242,112,127,.75));animation:fl 1.1s 1}
+.led{position:absolute;top:.12em;right:.14em;width:.07em;height:.07em;min-width:6px;min-height:6px;border-radius:50%;background:#8a2d3b;animation:idle 1.2s ease-in-out infinite alternate}
+.lit .led{background:var(--ok);box-shadow:0 0 10px var(--ok);animation:none}
+#name:focus,#name:focus-visible{outline:none}
+@keyframes idle{from{opacity:.25}to{opacity:.8}}
+.det,.rest{display:grid;grid-template-rows:1fr;transition:grid-template-rows 1s cubic-bezier(.2,.8,.2,1),opacity .9s .15s}
+.det>div,.rest>div{overflow:hidden;min-height:0;padding-bottom:30px}
+.rest>div{padding-bottom:0}
+body:not(.lit) .det,body:not(.lit) .rest{grid-template-rows:0fr;opacity:0;pointer-events:none}
+body:not(.lit) footer{display:none}
+nav ul,#burger{transition:opacity .8s .3s,visibility .8s .3s}
+body:not(.lit) nav ul,body:not(.lit) #burger{opacity:0;visibility:hidden;pointer-events:none}
+.facts{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:6px 18px;align-self:start}
+.facts div{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.facts div:last-child{border:0}.facts span{color:var(--mute)}.facts b{text-align:right;font-weight:600}
+#glow{transition:opacity 1s}body:not(.lit) #glow{opacity:0}
+body.ldg{overflow:hidden}
+#ld{position:fixed;inset:0;z-index:100;background:#030305;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;transition:transform .9s cubic-bezier(.77,0,.18,1),opacity .5s .5s}
+#ld.out{transform:translateY(-100%);opacity:0;pointer-events:none}
+#ld::before{content:"";position:absolute;top:0;left:50%;width:min(520px,100%);height:70%;transform:translateX(-50%);background:linear-gradient(to bottom,rgba(255,255,255,.12),transparent);clip-path:polygon(47% 0,53% 0,100% 100%,0 100%)}
+.ldc{display:flex;gap:5px;align-items:flex-end;height:46px;position:relative}
+.ldc i{width:7px;height:100%;border-radius:3px;background:linear-gradient(var(--pink),var(--violet));animation:bn .9s ease-in-out infinite alternate}
+.ldc i:nth-child(2){animation-delay:.1s}.ldc i:nth-child(3){animation-delay:.2s}.ldc i:nth-child(4){animation-delay:.3s}.ldc i:nth-child(5){animation-delay:.4s}.ldc i:nth-child(6){animation-delay:.5s}
+@keyframes bn{from{transform:scaleY(.2);transform-origin:bottom}to{transform:scaleY(1);transform-origin:bottom}}
+.ldl{display:flex;gap:clamp(4px,2vw,14px);font:700 clamp(46px,16vw,112px)/1 "Chakra Petch",Impact,sans-serif;position:relative}
+.ldl span{opacity:0;transform:translateY(40px) rotateX(-70deg);animation:li .8s forwards cubic-bezier(.2,.8,.2,1);background:linear-gradient(180deg,#fff,#7d7d8a);-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes li{to{opacity:1;transform:none}}
+.ldb{width:min(260px,70vw);height:3px;background:#1b1b25;border-radius:9px;overflow:hidden;position:relative}
+.ldb i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--violet));box-shadow:0 0 14px var(--pink)}
+.ldt{font:500 12px "Chakra Petch",sans-serif;letter-spacing:.25em;color:var(--mute);text-transform:uppercase;position:relative}
+.ldt b{color:var(--pink);margin-left:8px}
+.tag{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--surface);padding:6px 14px;border-radius:99px;font-size:13px;color:var(--mute)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 10px var(--ok);flex:none}
+h1{font-size:clamp(48px,14vw,120px);line-height:.95;margin:24px 0 10px;font-weight:700;text-transform:uppercase;background:linear-gradient(180deg,#fff,#80808c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font:500 clamp(18px,4vw,26px) "Chakra Petch",sans-serif;color:var(--pink);min-height:1.6em}
+.role::after{content:"|";margin-left:3px;animation:bl 1s steps(1) infinite;color:var(--violet)}
+@keyframes bl{50%{opacity:0}}
+.sub{max-width:600px;margin:10px auto 26px;color:var(--mute);font-size:clamp(15px,2.4vw,17px)}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 24px;border-radius:99px;font-weight:600;font-size:14px;border:1px solid var(--line);background:transparent;transition:.25s}
+.btn.p{background:linear-gradient(90deg,var(--pink),#c084fc);color:#12060a;border:0;box-shadow:0 0 30px rgba(242,112,127,.3)}
+.btn:hover{transform:translateY(-2px);border-color:var(--violet)}
+.btn:disabled{opacity:.6;cursor:not-allowed;transform:none}
+.pill{border:1px solid var(--line);background:var(--surface);border-radius:99px;padding:5px 13px;font-size:12.5px;color:var(--mute);transition:.2s}
+.pill:hover{color:var(--text)}.pill.on{background:linear-gradient(90deg,var(--pink),#c084fc);color:#12060a;border-color:transparent;font-weight:600}
+section{padding:clamp(56px,10vw,88px) 0}
+.eyebrow{color:var(--pink);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+h2{font-size:clamp(30px,7vw,52px);margin:8px 0 30px;text-transform:uppercase;line-height:1.05}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:34px}
+.about p{color:var(--mute);margin:0 0 16px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.sk{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:0 14px 34px rgba(0,0,0,.4),0 0 24px rgba(167,139,250,.06);animation:flt 4s ease-in-out infinite}
+.sk:nth-child(2n){animation-delay:-1.3s;animation-duration:4.7s}.sk:nth-child(3n){animation-delay:-2.5s;animation-duration:5.3s}
+@keyframes flt{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.sk.hide{display:none}
+.sk div{display:flex;justify-content:space-between;font-size:14px}.sk span:last-child{color:var(--violet);font-weight:600}
+.track{height:6px;background:#1b1b25;border-radius:9px;margin-top:9px;overflow:hidden}
+.fill{height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--violet));border-radius:9px;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.sk small{display:block;color:var(--mute);margin-top:6px;font-size:12px}
+.projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.3s;cursor:pointer;text-align:left;padding:0;display:block;width:100%}
+.card.hide{display:none}
+.card:hover{transform:translateY(-6px);border-color:#a78bfa88;box-shadow:0 20px 50px rgba(167,139,250,.15)}
+.thumb{height:130px;display:flex;align-items:flex-end;gap:6px;padding:16px;background:radial-gradient(circle at 70% 20%,rgba(167,139,250,.3),transparent 60%),#0a0a10}
+.thumb i{flex:1;border-radius:4px 4px 0 0;background:linear-gradient(var(--pink),var(--violet));opacity:.85}
+.cb{padding:18px 20px 20px}.cb h3{font-size:19px;margin-bottom:6px}
+.cb p{color:var(--mute);font-size:14px;margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{font-size:12px;padding:4px 10px;border-radius:99px;border:1px solid var(--line);color:var(--mute)}
+.more{margin-top:12px;font-size:13px;font-weight:600;color:var(--pink)}
+.two{display:grid;grid-template-columns:1.4fr 1fr;gap:36px}
+.tl{border-left:1px solid var(--line);margin-left:6px}
+.ti{position:relative;padding:0 0 26px 24px}
+.ti::before{content:"";position:absolute;left:-6px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--pink);box-shadow:0 0 14px var(--pink)}
+.ti small{color:var(--violet);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.ti h3{font-size:19px;margin:2px 0}.ti p{margin:0;color:var(--mute);font-size:14px}
+.job{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:10px;max-width:520px}
+.job .sum{margin:0 0 10px;font-size:14px;color:var(--mute)}
+.job .more-btn{background:none;border:0;padding:0;margin-top:12px;color:var(--pink);font-size:13px;font-weight:600}
+.job ul{margin:12px 0 0;padding-left:18px;color:var(--mute);font-size:14px;display:none}.job.open ul{display:block}
+.job li{margin-bottom:6px}
+.contact{text-align:center}
+.contact h2{font-size:clamp(32px,8vw,72px)}
+.form{position:relative;max-width:560px;margin:0 auto 24px;display:grid;gap:12px;text-align:left}
+.form input,.form textarea{width:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:13px 14px;color:var(--text);font:inherit;font-size:16px;outline:0}
+.form input:focus,.form textarea:focus{border-color:var(--violet);box-shadow:0 0 0 3px rgba(167,139,250,.18)}
+.soc{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;color:var(--mute);font-size:13px}
+#modal{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.75);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:16px}
+#modal.show{display:flex}
+.mbox{background:var(--surface);border:1px solid var(--line);border-radius:18px;max-width:560px;width:100%;max-height:88vh;overflow:auto;padding:24px;position:relative}
+.mbox h3{font-size:24px;margin-bottom:10px}.mbox p{color:var(--mute);margin:0 0 12px}
+.mbox ul{color:var(--mute);padding-left:18px}.x{position:absolute;top:12px;right:14px;background:none;border:1px solid var(--line);border-radius:50%;width:34px;height:34px}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);background:var(--text);color:#111;padding:10px 18px;border-radius:99px;font-size:14px;font-weight:600;opacity:0;transition:.3s;z-index:70;pointer-events:none}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(24px);transition:.8s}.rv.in{opacity:1;transform:none}
+@media(max-width:760px){
+#burger{display:block}
+nav ul{position:absolute;top:60px;left:0;right:0;flex-direction:column;gap:0;background:#08080b;border-bottom:1px solid var(--line);display:none;padding:8px 20px}
+nav ul.open{display:flex}nav ul a{display:block;padding:14px 0;border:0}
+.about,.two{grid-template-columns:1fr}.hero{padding-top:44px}
+.btn{padding:12px 20px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.ldl span{opacity:1;transform:none}.lit .beam{opacity:1}}
+</style>
+</head>
+<body class="ldg">
+<div id="ld"><div class="ldc"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="ldl"><span style="animation-delay:.1s">V</span><span style="animation-delay:.25s">A</span><span style="animation-delay:.4s">N</span><span style="animation-delay:.55s">S</span><span style="animation-delay:.7s">H</span></div><div class="ldb"><i id="ldb"></i></div><div class="ldt"><span id="ldt">Loading datasets…</span><b id="ldp">0%</b></div></div>
+<div id="prog"></div><div id="glow"></div>
+<nav><div class="wrap"><a class="logo" href="#top">VANSH<b>.</b>DATA</a>
+<button type="button" id="burger" aria-label="Menu">☰</button>
+<ul id="menu"><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#work">Work</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+<main>
+<header class="hero" id="top"><div class="beam"></div><div class="halo"></div><div class="wrap">
+<h1 id="name" role="button" tabindex="0" aria-label="Toggle the lights"><span class="nt">Vansh</span><i class="led"></i></h1>
+
+<div class="det"><div><span class="tag"><span class="dot"></span> Open to Data Analyst roles</span>
+<div class="role" id="role"></div>
+<p class="sub">Fresher data analyst with hands-on Python experience from my internship at BizzAppDev Systems Pvt. Ltd. I turn raw data into clear insights and dashboards.</p>
+<div class="btns"><a class="btn p" href="#work">View my work</a><a class="btn" href="#contact">Hire me</a></div>
+</div></div></div></header>
+<div class="rest"><div>
+
+<section id="about"><div class="wrap">
+<div class="eyebrow">01 · About</div><h2>Hi, I’m Vansh Rajput</h2>
+<div class="about rv"><div>
+<p>I’m Vansh Rajput, a fresher data analyst who loves turning messy spreadsheets into answers people can actually use. I like asking “why is this happening?” and then digging into the numbers until it makes sense.</p>
+<p>I completed a one-month Python Developer internship at BizzAppDev Systems Pvt. Ltd. (20 Nov – 20 Dec 2025), where I wrote and debugged scripts, automated reports with Pandas, and worked with databases and Git as part of a development team. That’s where I realised I enjoy the space between code and decisions.</p>
+<p>Right now I’m looking for my first data analyst role. I learn fast, explain things in simple words, and I’m happy to walk anyone through my findings, even if they’re not technical.</p></div>
+<div class="facts"><div><span>Name</span><b>Vansh Rajput</b></div><div><span>Role</span><b>Data Analyst (Fresher)</b></div><div><span>Experience</span><b>Python Developer Intern, BizzAppDev (Nov–Dec 2025)</b></div><div><span>Education</span><b>B.Sc. CS &amp; IT, Silver Oak University</b></div><div><span>CGPA</span><b>7.22</b></div><div><span>Tools</span><b>Python, SQL, Excel, Power BI</b></div><div><span>Looking for</span><b>Entry-level data analyst roles</b></div></div></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<div class="eyebrow">02 · Skills</div><h2>Toolkit</h2>
+<div class="tabs" id="tabs"><button type="button" class="pill on" data-t="all">All</button><button type="button" class="pill" data-t="code">Code</button><button type="button" class="pill" data-t="bi">BI &amp; Excel</button><button type="button" class="pill" data-t="stat">Analytics</button></div>
+<div class="skills" id="skl"></div>
+</div></section>
+
+<section id="work"><div class="wrap">
+<div class="eyebrow">03 · Work</div><h2>Selected projects</h2>
+<div class="tabs" id="ptabs"></div>
+<div class="projects" id="prj"></div>
+</div></section>
+
+<section id="experience"><div class="wrap two rv">
+<div><div class="eyebrow">04 · Experience</div><h2 style="font-size:clamp(28px,5vw,36px)">Internship</h2>
+<div class="tl"><div class="ti"><small>20 Nov – 20 Dec 2025 · Ahmedabad</small><h3>Python Developer Intern · BizzAppDev</h3><p>BizzAppDev Systems Pvt. Ltd. · experience letter received.</p>
+<div class="job" id="job"><p class="sum">Python scripting, data processing and automated reports with Pandas, in a real development team.</p>
+<div class="chips"><span>Python</span><span>Pandas</span><span>NumPy</span><span>MySQL</span><span>SQLite</span><span>Git / GitHub</span><span>PyTest</span></div>
+<ul id="jobul"><li>Set up a Python development environment and learned the company’s workflow and coding standards.</li><li>Wrote and debugged Python scripts for data processing, and completed a data processing module.</li><li>Automated report generation using Python libraries such as Pandas and NumPy.</li><li>Handled large datasets in smaller chunks to avoid memory errors, and fixed data format and type mismatches.</li><li>Worked with APIs and databases (MySQL, SQLite).</li><li>Used Git and GitHub for version control and wrote unit tests with PyTest.</li><li>Took part in team discussions and code reviews, and improved code readability and documentation.</li><li>Mentor feedback: moved from academic concepts to professional development practices, with a solid understanding of the software development life cycle.</li></ul>
+<button class="more-btn" id="jobbtn" type="button" aria-expanded="false" aria-controls="jobul">More details ▾</button></div></div></div></div>
+<div><div class="eyebrow">05 · Education</div><h2 style="font-size:clamp(28px,5vw,36px)">Background</h2>
+<div class="tl"><div class="ti"><small>Graduated May 2026</small><h3>B.Sc. Computer Science &amp; IT</h3><p>Silver Oak University</p><p style="margin-top:6px"><b style="color:var(--text)">CGPA: 7.22</b></p></div></div></div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap rv">
+<div class="eyebrow">06 · Contact</div><h2>Let’s work together</h2>
+<form class="form" id="form" autocomplete="on"><input id="fn" name="name" placeholder="Your name" maxlength="80" required><input id="fe" name="email" type="email" placeholder="Your email" maxlength="120" required><textarea id="fm" name="message" rows="4" placeholder="Tell me about the role or project" minlength="5" maxlength="1500" required></textarea><input id="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0"><button class="btn p" id="send" type="submit">Send message</button></form>
+<div class="soc"><button type="button" class="btn p" id="mailbtn">Email me</button><a class="btn" href="https://www.linkedin.com/in/rajputvansh/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="btn" href="https://github.com/rajputvansh-tech" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+</div></section>
+</div></div>
+</main>
+<footer>© 2026 Vansh Rajput · Data Analyst Portfolio</footer>
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="mbox"><button type="button" class="x" id="mx" aria-label="Close">✕</button><div id="mc"></div></div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const SK=[["Python (Pandas, NumPy)",88,"code","Core language, used at BizzAppDev"],["SQL",85,"code","Joins, CTEs, MySQL and SQLite"],["Git & GitHub",80,"code","Version control, used during internship"],["Matplotlib / Seaborn",80,"code","Charts for EDA and reports"],["Excel",90,"bi","Pivot tables, Power Query"],["Power BI",78,"bi","Dashboards and DAX basics"],["Statistics",80,"stat","Distributions, hypothesis tests"],["Data cleaning & EDA",90,"stat","Missing data, outliers, features"]];
+const PR=[
+{t:"Indian Startup Funding EDA",d:"Exploratory data analysis in Python on Indian startup funding data, looking at funding trends across years, sectors and cities.",k:["Python"],b:[35,50,45,70,85,60],u:"https://github.com/rajputvansh-tech/indian-startup-funding-eda",l:["Cleaned and prepared the funding dataset.","Explored trends by year, sector and location.","Visualised the findings with charts.","Documented the analysis in a notebook."]},
+{t:"Hospital ER Dashboard",d:"An Excel dashboard that turns emergency room data into clear, easy-to-read charts and key numbers.",k:["Excel"],b:[55,40,70,60,85,50],u:"https://github.com/rajputvansh-tech/hospital-er-dashboard-excel",l:["Cleaned and structured the raw ER data.","Built pivot tables for the key metrics.","Designed charts and an easy-to-read dashboard.","Added filters so users can explore the data."]},
+{t:"Zomato Restaurant Analysis",d:"A Power BI dashboard analysing Zomato restaurant data such as ratings, cuisines, costs and locations.",k:["Power BI"],b:[60,80,45,90,55,70],u:"https://github.com/rajputvansh-tech/zomato-restaurant-analysis",l:["Prepared and modelled the restaurant data.","Created measures and visuals in Power BI.","Compared ratings, cuisines and locations.","Built an interactive dashboard with filters."]},
+{t:"Olist E-commerce SQL Analysis",d:"SQL analysis of the Olist e-commerce dataset, covering orders, customers, products and sales.",k:["SQL"],b:[40,65,55,80,95,75],u:"https://github.com/rajputvansh-tech/olist-ecommerce-sql-analysis",l:["Wrote SQL queries using joins and aggregations.","Analysed orders, revenue and delivery data.","Looked at customer and product patterns.","Documented the queries and the results."]}];
+function safeHttpsUrl(raw){try{const u=new URL(raw);return u.protocol==="https:"?u.href:"#"}catch(_){return "#"}}
+function el(tag,attrs={},kids=[]){const n=document.createElement(tag);for(const[k,v]of Object.entries(attrs)){if(k==="text")n.textContent=String(v);else if(k==="class")n.className=String(v);else n.setAttribute(k,String(v))}for(const c of kids)if(c)n.appendChild(c);return n}
+/* role typing */
+const roles=["Data Analyst","Python Developer","SQL Storyteller","Dashboard Builder"];let ri=0,ci=0,del=false;
+(function type(){const w=roles[ri];$("#role").textContent=w.slice(0,ci);if(!del&&ci++===w.length){del=true;return setTimeout(type,1400)}if(del&&--ci<0){del=false;ci=0;ri=(ri+1)%roles.length}setTimeout(type,del?40:80)})();
+/* skills */
+SK.forEach(([name,pct,cat,desc])=>{const w=Math.max(0,Math.min(100,Number(pct)||0));$("#skl").appendChild(el("div",{class:"sk","data-c":cat,"data-k":name},[el("div",{},[el("span",{text:name}),el("span",{text:w+"%"})]),el("div",{class:"track"},[el("div",{class:"fill","data-w":w})]),el("small",{text:desc})]))});
+$("#tabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;$$("#tabs .pill").forEach(p=>p.classList.toggle("on",p===b));$$(".sk").forEach(s=>{s.classList.toggle("hide",b.dataset.t!=="all"&&s.dataset.c!==b.dataset.t);s.querySelector(".fill").style.width=s.querySelector(".fill").dataset.w+"%"})};
+/* projects */
+const tags=["All",...new Set(PR.flatMap(p=>p.k))];
+tags.forEach((t,i)=>$("#ptabs").appendChild(el("button",{class:"pill"+(i?"":" on"),type:"button","data-t":t,text:t})));
+PR.forEach((p,i)=>{$("#prj").appendChild(el("button",{class:"card",type:"button","data-i":i,"data-k":p.k.join(",")},[el("div",{class:"thumb"},p.b.map(v=>el("i",{style:"height:"+Math.max(5,Math.min(100,Number(v)||0))+"%"}))),el("div",{class:"cb"},[el("h3",{text:p.t}),el("p",{text:p.d}),el("div",{class:"chips"},p.k.map(k=>el("span",{text:k}))),el("div",{class:"more",text:"View details →"})])]))});
+function filt(t){$$("#ptabs .pill").forEach(p=>p.classList.toggle("on",p.dataset.t===t));$$(".card").forEach(c=>c.classList.toggle("hide",t!=="All"&&!c.dataset.k.split(",").includes(t)))}
+$("#ptabs").onclick=e=>{const b=e.target.closest("button");if(b)filt(b.dataset.t)};
+$("#prj").onclick=e=>{const c=e.target.closest(".card");if(!c)return;const p=PR[Number(c.dataset.i)];if(!p)return;const mc=$("#mc");mc.replaceChildren();mc.append(el("h3",{id:"mt",text:p.t}),el("p",{text:p.d}),el("ul",{},p.l.map(x=>el("li",{text:x}))),el("div",{class:"chips"},p.k.map(k=>el("span",{text:k}))),el("div",{class:"soc",style:"justify-content:flex-start"},[el("a",{class:"btn p",href:safeHttpsUrl(p.u),target:"_blank",rel:"noopener noreferrer",text:"View on GitHub"})]));$("#modal").classList.add("show")};
+/* job */
+$("#jobbtn").onclick=()=>{const o=$("#job").classList.toggle("open");$("#jobbtn").textContent=o?"Less details ▴":"More details ▾";$("#jobbtn").setAttribute("aria-expanded",String(o))};
+const close=()=>$("#modal").classList.remove("show");$("#mx").onclick=close;$("#modal").onclick=e=>{if(e.target.id==="modal")close()};addEventListener("keydown",e=>e.key==="Escape"&&close());
+/* contact */
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),2200)}
+const MAIL=["rajputvanshajay","gmail.com"].join("@");
+$("#mailbtn").onclick=()=>{const mob=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent),sub=encodeURIComponent("Hello Vansh");if(mob){location.href="mailto:"+MAIL+"?subject="+sub;return}const w=window.open("https://mail.google.com/mail/?view=cm&fs=1&to="+encodeURIComponent(MAIL)+"&su="+sub,"_blank","noopener");if(!w)location.href="mailto:"+MAIL+"?subject="+sub};
+/* Messages go to your inbox through FormSubmit (free). After you activate it once, replace MAIL in the next line with the private code they email you. */
+const FORM_URL="https://formsubmit.co/ajax/"+MAIL;
+const T0=Date.now(),emailRe=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/,clean=s=>s.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g,"").trim();let lastSend=0,ctrl=null;
+$("#form").onsubmit=async e=>{e.preventDefault();if($("#hp").value)return;
+if(Date.now()-T0<4000){toast("Please wait a moment and try again");return}
+if(Date.now()-lastSend<30000){toast("Please wait before sending another message");return}
+const btn=$("#send"),name=clean($("#fn").value),email=clean($("#fe").value),msg=clean($("#fm").value);
+if(!name||!emailRe.test(email)||msg.length<5){toast("Please enter a valid name, email and message");return}
+if((msg.match(/https?:\/\//gi)||[]).length>2){toast("Please remove extra links from your message");return}
+btn.disabled=true;btn.textContent="Sending…";ctrl=new AbortController();const timer=setTimeout(()=>ctrl.abort(),12000);
+try{const r=await fetch(FORM_URL,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({name:name,email:email,message:msg,_subject:"Portfolio message from "+name,_replyto:email,_template:"table",_captcha:"false"}),signal:ctrl.signal,credentials:"omit"});
+clearTimeout(timer);if(!r.ok)throw 0;lastSend=Date.now();e.target.reset();btn.textContent="Sent ✓";toast("Message sent. Thank you!");setTimeout(()=>{btn.disabled=false;btn.textContent="Send message"},30000)}
+catch(_){clearTimeout(timer);toast("Could not send. Please try again later.");btn.disabled=false;btn.textContent="Send message"}};
+addEventListener("pagehide",()=>{if(ctrl)ctrl.abort();$("#form").reset()});
+/* nav + scroll */
+$("#burger").onclick=()=>$("#menu").classList.toggle("open");$$("#menu a").forEach(a=>a.onclick=()=>$("#menu").classList.remove("open"));
+addEventListener("scroll",()=>{const h=document.documentElement;$("#prog").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"},{passive:true});
+addEventListener("pointermove",e=>{const g=$("#glow").style;g.setProperty("--x",e.clientX+"px");g.setProperty("--y",e.clientY+"px")},{passive:true});
+const secs=$$("main section,header"),nav=$$("#menu a");
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nav.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});secs.forEach(s=>spy.observe(s));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add("in");t.querySelectorAll(".fill").forEach(f=>f.style.width=f.dataset.w+"%");io.unobserve(t)}),{threshold:.12});
+$$(".rv,#skills .skills").forEach(el=>io.observe(el));
+/* lights */
+const nm=$("#name"),isLit=()=>document.body.classList.contains("lit");
+function lights(on){document.body.classList.toggle("lit",on);if(!on)scrollTo({top:0,behavior:"smooth"})}
+nm.onclick=()=>lights(!isLit());
+nm.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();lights(!isLit())}};
+/* preloader & intro */
+(function preloader(){
+const bar=$("#ldb"),pct=$("#ldp"),txt=$("#ldt"),ld=$("#ld");
+const stages=["Loading datasets…","Cleaning tables…","Building charts…","Ready."];
+let p=0,si=0;
+const iv=setInterval(()=>{
+p=Math.min(100,p+Math.floor(Math.random()*18)+10);
+if(bar)bar.style.width=p+"%";
+if(pct)pct.textContent=p+"%";
+const nextStage=Math.min(stages.length-1,Math.floor((p/100)*stages.length));
+if(nextStage!==si&&txt){si=nextStage;txt.textContent=stages[si]}
+if(p>=100){
+clearInterval(iv);
+setTimeout(()=>{
+if(ld)ld.classList.add("out");
+document.body.classList.remove("ldg");
+document.body.classList.add("lit");
+$$(".rv,#skills .skills").forEach(el=>{
+const r=el.getBoundingClientRect();
+if(r.top<window.innerHeight){el.classList.add("in");el.querySelectorAll(".fill").forEach(f=>f.style.width=f.dataset.w+"%")}
+});
+},260);
+}
+},90);
+})();
+</script>
+</body>
+</html>
